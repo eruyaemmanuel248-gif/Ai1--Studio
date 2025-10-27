@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI1 Studio</title>
+  <meta name="description" content="Affordable one‑page websites for small businesses. Fast, modern, mobile‑ready." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;          /* page background */
+      --card:#121822;        /* card background */
+      --muted:#9fb0c3;       /* secondary text */
+      --text:#e7f0fa;        /* primary text */
+      --brand:#28c97b;       /* accent */
+      --brand-2:#22a2ff;     /* secondary accent */
+      --ring: rgba(40,201,123,.35);
+      --radius: 16px;
+      --shadow: 0 15px 45px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:var(--bg); color:var(--text); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:1100px; margin-inline:auto; padding:24px}
+    .grid{display:grid; gap:18px}
+    .btn{display:inline-block; padding:14px 20px; border-radius:999px; font-weight:700; letter-spacing:.2px; box-shadow:var(--shadow);}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#08131a}
+    .btn.ghost{border:1px solid #2b3544; color:var(--text);}
+
+    /* Header */
+    header{position:sticky; top:0; background:linear-gradient(180deg, rgba(11,15,20,.9), rgba(11,15,20,.55)); backdrop-filter: blur(10px); border-bottom:1px solid #1c2430; z-index:10}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 24px}
+    .logo{display:flex; align-items:center; gap:10px; font-weight:800}
+    .logo-badge{width:34px; height:34px; border-radius:10px; background:radial-gradient(120% 120% at 0% 0%, var(--brand) 0%, var(--brand-2) 60%, #3a79ff 100%); box-shadow:0 8px 30px rgba(34,162,255,.5)}
+    nav a{margin-left:18px; color:var(--muted)}
+    nav a:hover{color:var(--text)}
+
+    /* Hero */
+    .hero{padding:72px 24px 36px}
+    .hero-wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+    .tag{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; background:#0e1621; color:#bcd0e6; border:1px solid #1f2a38; border-radius:999px; font-size:12px}
+    .tag .dot{width:8px; height:8px; background:var(--brand); border-radius:999px; box-shadow:0 0 0 6px var(--ring)}
+    h1{font-size: clamp(32px, 4.2vw, 56px); line-height:1.05; margin:14px 0 16px}
+    .lead{color:#c6d7ea; font-size: clamp(15px, 1.6vw, 18px)}
+    .hero-card{background:linear-gradient(180deg,#111927,#0e141d); border:1px solid #1f2a38; padding:18px; border-radius:var(--radius); box-shadow:var(--shadow)}
+
+    /* Cards */
+    .cards{grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); margin-top:24px}
+    .card{background:var(--card); border:1px solid #202a39; border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card h3{margin:6px 0 8px}
+    .muted{color:var(--muted)}
+
+    /* Sections */
+    section{padding:56px 24px}
+    .section-title{font-size: clamp(24px, 3vw, 36px); margin:0 0 8px}
+    .section-sub{color:var(--muted); margin:0 0 22px}
+
+    /* Pricing */
+    .pricing{grid-template-columns: repeat(auto-fit,minmax(260px,1fr))}
+    .price{font-size:40px; font-weight:800}
+    .plan{position:relative; overflow:hidden}
+    .plan.popular{border-color:var(--brand)}
+    .badge{position:absolute; top:16px; right:-30px; transform:rotate(35deg); background:var(--brand); color:#00120a; font-weight:800; padding:6px 46px}
+
+    /* Portfolio */
+    .gallery{grid-template-columns: repeat(auto-fit,minmax(220px,1fr))}
+    .thumb{border-radius:12px; overflow:hidden; border:1px solid #203043}
+
+    /* Contact */
+    form{display:grid; gap:12px}
+    input, textarea{background:#0e1621; border:1px solid #1f2a38; color:var(--text); border-radius:12px; padding:12px 14px; font:inherit}
+    input:focus, textarea:focus{outline:none; border-color:var(--brand); box-shadow:0 0 0 4px var(--ring)}
+
+    footer{padding:28px 24px; color:#8ea6bf; border-top:1px solid #1c2430}
+
+    /* Responsive */
+    @media (max-width: 880px){
+      .hero-wrap{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="nav container">
+      <div class="logo"><span class="logo-badge"></span> <span>AI1 Web Studio</span></div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#work">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-wrap">
+      <div>
+        <span class="tag"><span class="dot"></span> Available this week — 3 slots left</span>
+        <h1>Affordable one‑page websites for small businesses</h1>
+        <p class="lead">I build fast, mobile‑ready pages for restaurants, salons, event flyers, POS agents, and personal brands. Delivered in 48 hours with your WhatsApp contact and map location.</p>
+        <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:18px; gap:12px">
+          <a class="btn primary" href="#pricing">See Pricing</a>
+          <a class="btn ghost" href="https://wa.me/2348012345678?text=Hi%20AI1!%20I%20need%20a%20one-page%20website" target="_blank">Chat on WhatsApp</a>
+        </div>
+        <div class="cards grid" style="margin-top:20px">
+          <div class="card"><strong>48h Delivery</strong><p class="muted">Simple content + images and you’re live.</p></div>
+          <div class="card"><strong>Mobile First</strong><p class="muted">Looks great on phones and low data.</p></div>
+          <div class="card"><strong>SEO Basics</strong><p class="muted">Google‑friendly titles, speed, and meta tags.</p></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop" alt="Laptop on desk" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">What I can build for you</h2>
+      <p class="section-sub">HTML + CSS only — fast, lightweight, easy to maintain.</p>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Business Landing Page</h3>
+          <p class="muted">Showcase services, location map, WhatsApp CTA, and pricing.</p>
+        </div>
+        <div class="card">
+          <h3>Link‑in‑Bio Page</h3>
+          <p class="muted">Your links, photos, and contact in one shareable URL.</p>
+        </div>
+        <div class="card">
+          <h3>Restaurant/Menu Page</h3>
+          <p class="muted">Photo menu with prices and pick‑up/delivery instructions.</p>
+        </div>
+        <div class="card">
+          <h3>Event/Flyer Page</h3>
+          <p class="muted">Countdown timer, venue, dress code, and ticket info.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="container">
+      <h2 class="section-title">Simple pricing</h2>
+      <p class="section-sub">Pay once. Host free on GitHub Pages or Netlify.</p>
+      <div class="grid pricing">
+        <div class="card plan">
+          <h3>Starter</h3>
+          <p class="muted">One‑page site • 3 sections • 1 revision</p>
+          <p class="price">₦35,000</p>
+          <a class="btn primary" href="https://wa.me/2348012345678?text=I%20want%20the%20Starter%20plan" target="_blank">Book Starter</a>
+        </div>
+        <div class="card plan popular">
+          <span class="badge">POPULAR</span>
+          <h3>Business</h3>
+          <p class="muted">One‑page site • 5 sections • 3 revisions • Basic logo</p>
+          <p class="price">₦60,000</p>
+          <a class="btn primary" href="https://wa.me/2348012345678?text=I%20want%20the%20Business%20plan" target="_blank">Book Business</a>
+        </div>
+        <div class="card plan">
+          <h3>Pro</h3>
+          <p class="muted">Microsite • 2 pages • 5 revisions • Priority support</p>
+          <p class="price">₦95,000</p>
+          <a class="btn primary" href="https://wa.me/2348012345678?text=I%20want%20the%20Pro%20plan" target="_blank">Book Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="container">
+      <h2 class="section-title">Recent work</h2>
+      <p class="section-sub">Replace these placeholders with screenshots from your projects.</p>
+      <div class="grid gallery">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Portfolio 1"></div>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Portfolio 2"></div>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1200&auto=format&fit=crop" alt="Portfolio 3"></div>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" alt="Portfolio 4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let’s talk</h2>
+      <p class="section-sub">Send your text, photos, and preferred colors. I’ll share a preview link.</p>
+      <div class="grid" style="grid-template-columns:1.1fr .9fr; gap:24px">
+        <form action="mailto:you@example.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          <button class="btn primary" type="submit">Email Me</button>
+          <a class="btn ghost" target="_blank" href="https://wa.me/2348012345678?text=Hi%20AI1,%20I%20have%20a%20project">WhatsApp Me</a>
+        </form>
+        <div class="card">
+          <h3>Why clients choose me</h3>
+          <ul>
+            <li>Clean, modern designs</li>
+            <li>Fast turnaround</li>
+            <li>Clear pricing — no surprises</li>
+            <li>Lifetime minor text edits</li>
+          </ul>
+          <div style="height:10px"></div>
+          <h3>Service Areas</h3>
+          <p class="muted">Remote (worldwide) • Lagos • Abuja • PH • Asaba</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+      <span>© <span id="y"></span> AI1 Web Studio</span>
+      <span class="muted">Built with HTML + CSS only</span>
+      <h3>Made by David eruya</h3>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
